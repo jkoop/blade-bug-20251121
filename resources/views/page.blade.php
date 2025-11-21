@@ -1,0 +1,1 @@
+<x-alfa name="FOO" />
